@@ -122,10 +122,6 @@ https://cdn-main.lolokoko.tv/REDLIGHT.stream/chunks.m3u8
 http://live-1.otcnet.ru/shelkhdmts/playlist.m3u8
 #EXTINF:-1 tvg-id="VisitXTV.nl" tvg-logo="https://i.imgur.com/avtSqUu.png" group-title="XXX",Visit-X TV (720p)
 https://stream.visit-x.tv/vxtv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="XXXCartoons.de" tvg-logo="https://i.imgur.com/kNYY78z.png" group-title="Animation;XXX",XXX Cartoons (520p)
-http://144.76.58.245:2307/cartoon/index.m3u8
-
-
 #EXTINF:-1 tvg-id="Japan" tvg-logo="" group-title="XXX",东热01
 https://video1.rhsj520.com/nyrm3/2011225/DR/n0011/index.m3u8
 #EXTINF:-1 tvg-id="Japan" tvg-logo="" group-title="XXX",东热02
